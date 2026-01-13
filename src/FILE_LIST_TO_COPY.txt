@@ -1,0 +1,118 @@
+=====================================================
+DAFTAR FILE YANG PERLU DICOPY DARI FIGMA MAKE
+=====================================================
+
+📁 ROOT PROJECT (6 files)
+──────────────────────────
+✅ package.json
+✅ vite.config.ts
+✅ tsconfig.json
+✅ index.html
+✅ .gitignore
+✅ README.md
+
+📁 src/ (2 files)
+──────────────────────────
+✅ main.tsx
+✅ App.tsx
+
+📁 src/styles/ (1 file)
+──────────────────────────
+✅ globals.css
+
+📁 src/components/ (13 files)
+──────────────────────────
+✅ Sidebar.tsx
+✅ Header.tsx
+✅ LoginPage.tsx
+✅ SplashScreen.tsx          ⭐ BARU!
+✅ SummaryCards.tsx
+✅ SalesChart.tsx
+✅ OrdersTable.tsx
+✅ ProductPage.tsx
+✅ TransactionPage.tsx
+✅ CustomerPage.tsx
+✅ ReportPage.tsx
+✅ ShippingPage.tsx
+✅ SettingsPage.tsx
+
+📁 src/components/ui/ (48 files)
+──────────────────────────
+✅ accordion.tsx
+✅ alert-dialog.tsx
+✅ alert.tsx
+✅ aspect-ratio.tsx
+✅ avatar.tsx
+✅ badge.tsx
+✅ breadcrumb.tsx
+✅ button.tsx
+✅ calendar.tsx
+✅ card.tsx
+✅ carousel.tsx
+✅ chart.tsx
+✅ checkbox.tsx
+✅ collapsible.tsx
+✅ command.tsx
+✅ context-menu.tsx
+✅ dialog.tsx
+✅ drawer.tsx
+✅ dropdown-menu.tsx
+✅ form.tsx
+✅ hover-card.tsx
+✅ input-otp.tsx
+✅ input.tsx
+✅ label.tsx
+✅ menubar.tsx
+✅ navigation-menu.tsx
+✅ pagination.tsx
+✅ popover.tsx
+✅ progress.tsx
+✅ radio-group.tsx
+✅ resizable.tsx
+✅ scroll-area.tsx
+✅ select.tsx
+✅ separator.tsx
+✅ sheet.tsx
+✅ sidebar.tsx
+✅ skeleton.tsx
+✅ slider.tsx
+✅ sonner.tsx
+✅ switch.tsx
+✅ table.tsx
+✅ tabs.tsx
+✅ textarea.tsx
+✅ toggle-group.tsx
+✅ toggle.tsx
+✅ tooltip.tsx
+✅ use-mobile.ts
+✅ utils.ts
+
+📁 src/components/figma/ (1 file)
+──────────────────────────
+✅ ImageWithFallback.tsx
+
+=====================================================
+TOTAL: 71 FILES
+=====================================================
+
+📝 PANDUAN:
+1. Buat project Vite baru: npm create vite@latest
+2. Copy semua file di atas ke lokasi yang sesuai
+3. Install dependencies: npm install lucide-react recharts motion
+4. Install Tailwind: npm install tailwindcss@next @tailwindcss/vite@next
+5. Jalankan: npm run dev
+
+🎯 PRIORITAS COPY:
+1. File konfigurasi (package.json, vite.config.ts, dll)
+2. main.tsx & App.tsx
+3. globals.css
+4. Components utama (Sidebar, Header, dll)
+5. UI components
+6. Figma components
+
+⚡ CARA TERCEPAT:
+- Buka tab "Code" di Figma Make
+- Copy satu per satu atau gunakan fitur export jika ada
+- Paste ke VSCode di lokasi yang sama
+
+✨ SELAMAT! Dashboard siap digunakan!
